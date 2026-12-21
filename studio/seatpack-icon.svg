@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="seatpack icon">
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
+  <g transform="translate(106 106) scale(0.586)">
+<defs><linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6572"/><stop offset="1" stop-color="#B00A18"/></linearGradient></defs>
+<path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/>
+<g transform="translate(-42.7 -75.3) scale(1.167)"><g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g>
+      <path  d="M214 236 C 214 170, 298 170, 298 236" fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" />
+      <path  d="M186 226 H326 L340 362 Q343 392 313 392 H199 Q169 392 172 362 Z" fill="#ffffff"/>
+      <circle  cx="214" cy="244" r="13" fill="#ea4335"/>
+      <circle  cx="298" cy="244" r="13" fill="#ea4335"/>
+    </g>
+    </g></g>
+  </g>
+</svg>

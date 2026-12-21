@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="seatsweep icon">
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
+  <g transform="translate(106 106) scale(0.586)">
+<defs><linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#78E6FC"/><stop offset="1" stop-color="#298DA1"/></linearGradient></defs>
+<path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/>
+<g transform="translate(-23.2 -50.2) scale(1.201)"><g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g>
+      <path  d="M160 300 C 128 300, 118 268, 144 254 C 140 222, 182 210, 204 228 C 220 198, 272 196, 288 228 C 318 220, 344 242, 332 268 C 350 280, 340 306, 316 306 L160 306 Z" fill="#ffffff"/>
+      <circle  cx="256" cy="258" r="18" fill="#5A8FD8"/>
+      <path  d="M256 276 V300 H292" fill="none" stroke="#5A8FD8" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    </g></g>
+  </g>
+</svg>

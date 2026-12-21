@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="kertascan icon, animated">
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
+  <g transform="translate(106 106) scale(0.586)">
+<defs><style>
+.plate{transform-origin:256px 256px;animation:plate 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes plate{0%{transform:scale(.93);opacity:0}8%{transform:scale(1);opacity:1}92%{transform:scale(1);opacity:1}100%{transform:scale(.93);opacity:0}}
+.gate{animation:gate 5.2s ease-in-out infinite}
+@keyframes gate{0%,10%{opacity:0}16%{opacity:1}84%{opacity:1}90%,100%{opacity:0}}
+
+.b0{stroke-dasharray:194 202;animation:b0 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes b0{0%,16%{stroke-dashoffset:198}30%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:198}}
+.b1{stroke-dasharray:194 202;animation:b1 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes b1{0%,26%{stroke-dashoffset:198}40%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:198}}
+.b2{stroke-dasharray:194 202;animation:b2 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes b2{0%,36%{stroke-dashoffset:198}50%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:198}}
+.tr{transform-origin:322px 154px;animation:tr 5.2s cubic-bezier(.34,1.56,.64,1) infinite}
+@keyframes tr{0%,52%{transform:scale(.6);opacity:0}64%,86%{transform:scale(1);opacity:1}95%,100%{transform:scale(.6);opacity:0}}
+.pap{animation:pap 5.2s ease-out infinite}
+@keyframes pap{0%,16%{opacity:0}26%,86%{opacity:1}95%,100%{opacity:0}}
+.beam{animation:beam 5.2s ease-in-out infinite}
+@keyframes beam{0%,64%{transform:translate(0,0);opacity:0}68%{opacity:.85}82%{transform:translate(0,116px);opacity:.85}86%,100%{transform:translate(0,116px);opacity:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}
+</style>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C5C85"/><stop offset="1" stop-color="#293350"/></linearGradient></defs>
+<g class="plate"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/></g>
+<g class="gate"><g transform="translate(26.4 26.4) scale(0.897)">
+<g class="pap" transform="rotate(-7 256 261)"><rect x="196" y="182" width="120" height="158" rx="10" fill="#FDFAF4"/>
+<rect x="218" y="204" width="76" height="11" rx="5.5" fill="#293350" opacity="0.55"/>
+<rect x="218" y="228" width="55" height="11" rx="5.5" fill="#293350" opacity="0.55"/>
+<rect x="218" y="252" width="76" height="11" rx="5.5" fill="#293350" opacity="0.55"/>
+<rect x="218" y="276" width="55" height="11" rx="5.5" fill="#293350" opacity="0.55"/><rect x="200" y="186" width="112" height="10" rx="5" fill="#B8C5E7" class="beam"/></g>
+<path class="b0" d="M150 222V114h86" fill="none" stroke="#FDFAF4" stroke-width="36" stroke-linejoin="round"/>
+<path class="b1" d="M150 290v108h86" fill="none" stroke="#FDFAF4" stroke-width="36" stroke-linejoin="round"/>
+<path class="b2" d="M276 398h86V290" fill="none" stroke="#FDFAF4" stroke-width="36" stroke-linejoin="round"/>
+<path class="tr" d="M268 100l108 108H268z" fill="#B8C5E7" stroke="#B8C5E7" stroke-width="8" stroke-linejoin="round"/>
+</g></g>
+  </g>
+</svg>

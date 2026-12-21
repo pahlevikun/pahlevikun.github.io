@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="tidepost icon">
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
+  <path d="M186 336c0-66 24-108 70-126" fill="none" stroke="#fbf7ee" stroke-width="34" stroke-linecap="round"/>
+  <path d="M326 336c0-66-24-108-70-126" fill="none" stroke="#fbf7ee" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="256" cy="176" r="30" fill="#fbf7ee"/>
+  <path d="M160 368h192" stroke="#8a4a74" stroke-width="22" stroke-linecap="round"/>
+</svg>
